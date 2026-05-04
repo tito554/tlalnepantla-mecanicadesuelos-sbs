@@ -1,0 +1,51 @@
+# Mecanicadesuelos — Tlalnepantla
+
+> Geotechnical engineering services in Tlalnepantla, México.
+
+## Services
+- [Aislacion Sismica](https://tlalnepantla.mecanicadesuelos.sbs/aislacion-sismica/)
+- [Anclajes](https://tlalnepantla.mecanicadesuelos.sbs/anclajes/)
+- [Calicatas](https://tlalnepantla.mecanicadesuelos.sbs/calicatas/)
+- [Cbr Vial](https://tlalnepantla.mecanicadesuelos.sbs/cbr-vial/)
+- [Cimentaciones](https://tlalnepantla.mecanicadesuelos.sbs/cimentaciones/)
+- [Columnas Grava](https://tlalnepantla.mecanicadesuelos.sbs/columnas-grava/)
+- [Densidad Cono Arena](https://tlalnepantla.mecanicadesuelos.sbs/densidad-cono-arena/)
+- [Ensayo Cpt](https://tlalnepantla.mecanicadesuelos.sbs/ensayo-cpt/)
+- [Ensayos Proctor](https://tlalnepantla.mecanicadesuelos.sbs/ensayos-proctor/)
+- [Estabilidad Taludes](https://tlalnepantla.mecanicadesuelos.sbs/estabilidad-taludes/)
+- [Excavaciones Profundas](https://tlalnepantla.mecanicadesuelos.sbs/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://tlalnepantla.mecanicadesuelos.sbs/excavaciones-subterraneo/)
+- [Exploracion](https://tlalnepantla.mecanicadesuelos.sbs/exploracion/)
+- [Geotecnia Vial](https://tlalnepantla.mecanicadesuelos.sbs/geotecnia-vial/)
+- [Granulometria](https://tlalnepantla.mecanicadesuelos.sbs/granulometria/)
+- [Inyecciones](https://tlalnepantla.mecanicadesuelos.sbs/inyecciones/)
+- [Laboratorio In Situ](https://tlalnepantla.mecanicadesuelos.sbs/laboratorio-in-situ/)
+- [Laboratorio Lab](https://tlalnepantla.mecanicadesuelos.sbs/laboratorio-lab/)
+- [Licuefaccion](https://tlalnepantla.mecanicadesuelos.sbs/licuefaccion/)
+- [Limites Atterberg](https://tlalnepantla.mecanicadesuelos.sbs/limites-atterberg/)
+- [Losas Fundacion](https://tlalnepantla.mecanicadesuelos.sbs/losas-fundacion/)
+- [Masw](https://tlalnepantla.mecanicadesuelos.sbs/masw/)
+- [Mejoramiento](https://tlalnepantla.mecanicadesuelos.sbs/mejoramiento/)
+- [Microzonificacion Sismica](https://tlalnepantla.mecanicadesuelos.sbs/microzonificacion-sismica/)
+- [Monitoreo Excavaciones](https://tlalnepantla.mecanicadesuelos.sbs/monitoreo-excavaciones/)
+- [Muros Contencion](https://tlalnepantla.mecanicadesuelos.sbs/muros-contencion/)
+- [Pavimento Flexible](https://tlalnepantla.mecanicadesuelos.sbs/pavimento-flexible/)
+- [Pavimento Rigido](https://tlalnepantla.mecanicadesuelos.sbs/pavimento-rigido/)
+- [Permeabilidad In Situ](https://tlalnepantla.mecanicadesuelos.sbs/permeabilidad-in-situ/)
+- [Pilotes](https://tlalnepantla.mecanicadesuelos.sbs/pilotes/)
+- [Refraccion Sismica](https://tlalnepantla.mecanicadesuelos.sbs/refraccion-sismica/)
+- [Resistividad](https://tlalnepantla.mecanicadesuelos.sbs/resistividad/)
+- [Sismica](https://tlalnepantla.mecanicadesuelos.sbs/sismica/)
+- [Sondajes Spt](https://tlalnepantla.mecanicadesuelos.sbs/sondajes-spt/)
+- [Taludes](https://tlalnepantla.mecanicadesuelos.sbs/taludes/)
+- [Triaxial](https://tlalnepantla.mecanicadesuelos.sbs/triaxial/)
+- [Tuneles Suelo Blando](https://tlalnepantla.mecanicadesuelos.sbs/tuneles-suelo-blando/)
+- [Vibrocompactacion](https://tlalnepantla.mecanicadesuelos.sbs/vibrocompactacion/)
+- [Zapatas](https://tlalnepantla.mecanicadesuelos.sbs/zapatas/)
+
+## Contact
+- Website: https://tlalnepantla.mecanicadesuelos.sbs/
+
+## About
+This site provides geotechnical engineering services in Tlalnepantla, México.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
